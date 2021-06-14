@@ -1,17 +1,13 @@
 # 简介
-easy框架基础jar包管理，包含工具库、三方组件、框架、（公司中间件）等。
-
-# 如何扩展
-* 方式一，直接copy，添加公司的中间件相关包，作为公司或团队的父pom使用
-* 方式二，继承当前pom，添加公司的中间件相关包，作为公司或团队的父pom使用
+easy框架父pom，在spring-boot-dependencies基础上，增加常用util、三方组件、框架包等，业务系统只需继承该pom，即可免于绝大部分jar包的版本管理；业务系统的包版本需要升级时，仅需升级该父pom，而无需每个业务系统都进行升级。
 
 # 约定
 * 最小引用原则，比如 `mysql` 包只有 `dao` 层才会用到，应该将 `mysql` 放到 `dao` 的 `pom` 中。
-* 工具类库推荐使用 `apache commons` 包，集合校验推荐使用 `apache commons-collections4` 包，集合创建推荐使用 `google guava` 包，其他推荐使用 `hutool`工具库。
 * 日志推荐使用 `log4j2`，并使用 `slf4j` 做桥接。
-* 模板引擎推荐使用 `freemarker`，`velocity` 官方近10年没有维护，新版 `spring` 也放弃了对其的兼容。
 * 文件上传推荐使用 `commons-fileupload`，在 `springMVC` 中使用非常简单方便。
 * 接口大量入参字段需要校验，推荐使用 `hibernate-validator`。
+* 模板引擎推荐使用 `freemarker`，`velocity` 官方近10年没有维护，新版 `spring` 也放弃了对其的兼容。
+* 工具类库推荐使用 `apache commons` 包，集合校验推荐使用 `apache commons-collections4` 包，集合创建推荐使用 `google guava` 包，其他推荐使用 `hutool`工具库。
 
 # 基础脚手架(archetype)
 [springboot脚手架]()
