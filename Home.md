@@ -11,7 +11,7 @@ easy框架基础jar包管理，包含工具库、三方组件、框架、扩展�
 * 日志推荐使用 `log4j2`，并使用 `slf4j` 做桥接。
 * 模板引擎推荐使用 `freemarker`，`velocity` 官方近10年没有维护，新版 `spring` 也放弃了对其的兼容。
 * 文件上传推荐使用 `commons-fileupload`，在 `springMVC` 中使用非常简单方便。
-* 接口大量入参字段需要校验，推荐使用 `hibernate-validator`，个别字段校验推荐使用 `金鼎util` 中的验证工具。
+* 接口大量入参字段需要校验，推荐使用 `hibernate-validator`。
 
 # 基础脚手架(archetype)
 [springboot脚手架]()
